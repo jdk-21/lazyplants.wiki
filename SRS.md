@@ -99,18 +99,16 @@ Instead, it provides a background for those requirements, which are defined in d
 
 
 ### 2.1 Vision
-to be determined (tbd)
+Our vision is to create an automatic plant watering system for all those that cant keep their plants alive because they’re too lazy to water them. With ‚LazyPlants‘ we want to save those sad, dried out plants. To give them back the joy of life, we want to develop a cost-effective solution. The plants should be optimally monitored and supplied by microcontrollers and sensors.
 
 ### 2.2 Use Case Diagram
-to be determined (tbd)
+![Use Case Diagram](https://lazysmartplants.files.wordpress.com/2020/10/ucd.png?w=1024)
 
 ### 2.3 Technology Stack
 to be determined (tbd)
 
 ## 3. Specific Requirements
-[This section of the SRS should contain all the software requirements to a level of detail sufficient to enable designers to design a system to satisfy those requirements, 
-and testers to test that the system satisfies those requirements.   When using use-case modeling, these requirements are captured in the Use-Cases and the applicable 
-supplementary specifications.  If use-case modeling is not used, the outline for supplementary specifications may be inserted directly into this section, as shown below.]
+This section will list all functional requirements for "LazyPlants" and explains their functionality. Each of the following subsections represents a subsystem of our app.
 
 ### 3.1 Functionality
 [This section describes the functional requirements of the system for those requirements which are expressed in the natural language style. For many applications, this may 
