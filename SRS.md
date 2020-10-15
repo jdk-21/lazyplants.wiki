@@ -51,8 +51,7 @@ Version <1.0>
 This Software Requirements Specification was created to collect and organize the requirements for the LazyPlant application. It contains a thorough description of the expected functionality for the project and non-functional requirements. These are critical to the understanding between the hardware and software. The document will also form the basis for cost estimation and subsequent validation of the results obtained.
 
 ### 1.2 Scope
-[A brief description of the software application that the SRS applies to; the feature or other subsystem grouping; what Use-Case model(s) it is associated with;  and anything 
-else that is affected or influenced by this document.]
+Our goal for this semester is to connect all hardware so that data can be exchanged. The sensors should forward measuring results to the app and these results should be stored in a local database.
 
 ### 1.3 Definitions, Acronyms and Abbreviations
 | Abbrevation | Explanation                            |
@@ -72,7 +71,7 @@ else that is affected or influenced by this document.]
 
 
 ### 1.5 Overview
-[This subsection should describe what the rest of the SRS contains and explain how the document is organized.]
+This section gives a quick overiew overview of the SRS: In the next chapter, the Overall Description section, an overview of the functionality of the product and an use-case-diagram is given. The third chapter, the Requirements Specification section, provides an more detailed description of the requirements in chapter 3.1. Further requirements like usability, reliability and supportability are listed in chapters 3.2 through 3.12. Chapter four contains supporting information.
 
 ## 2. Overall Description
 [This section of the SRS should describe the general factors that affect the product and its requirements.  This section does not state specific requirements.  
