@@ -74,16 +74,6 @@ Our goal for this semester is to connect all hardware so that data can be exchan
 This section gives a quick overiew overview of the SRS: In the next chapter, the Overall Description section, an overview of the functionality of the product and an use-case-diagram is given. The third chapter, the Requirements Specification section, provides an more detailed description of the requirements in chapter 3.1. Further requirements like usability, reliability and supportability are listed in chapters 3.2 through 3.12. Chapter four contains supporting information.
 
 ## 2. Overall Description
-[This section of the SRS should describe the general factors that affect the product and its requirements.  This section does not state specific requirements.  
-Instead, it provides a background for those requirements, which are defined in detail in Section 3, and makes them easier to understand. Include such items as:
- - product perspective
- - product functions
- - user characteristics
- - constraints
- - assumptions and dependencies
- - requirements subsets]
-
-
 ### 2.1 Vision
 Our vision is to create an automatic plant watering system for all those that cant keep their plants alive because they’re too lazy to water them. With "LazyPlants" we want to save those sad, dried out plants. To give them back the joy of life, we want to develop a cost-effective solution. The plants should be optimally monitored and supplied by microcontrollers and sensors.
 
