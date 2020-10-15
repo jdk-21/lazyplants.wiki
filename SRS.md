@@ -42,45 +42,32 @@ Version <1.0>
 #Revision History
 -----
 
-|    Date    | Version | Description | Author |
-|------------|---------|-------------|--------|
-| XX.XX.XXXX |   X.X   |  <details>  | <name> |
+|    Date    | Version | Description |
+|------------|---------|-------------|
+| 15.10.2020 |   1.0   |  topic 1-2  |
 
 ## 1. Introduction
-[The introduction of the Software Requirements Specification (SRS) should provide an overview of the entire SRS. It should include the purpose, scope, definitions, acronyms, 
-abbreviations, references, and overview of the SRS.]
-[Note: The Software Requirements Specification (SRS) captures the complete software requirements for the system, or a portion of the system.  Following is a typical SRS 
-outline for a project using only traditional natural-language style requirements � with no use-case modeling.  It captures all requirements in a single document,  with  
-applicable sections inserted from the  Supplementary Specifications (which would no longer be needed).  For a template of an SRS using use-case modeling, which consists of 
-a package containing Use-Cases of the use-case model and applicable Supplementary Specifications and other supporting information, see rup_SRS-uc.dot.]
-[Many different arrangements of an SRS are possible.  Refer to [IEEE830-1998] for further elaboration of these explanations, as well as other options for SRS organization.]
-
 ### 1.1 Purpose
-[Specify the purpose of this SRS. The SRS should fully describe the external behavior of the application or subsystem identified. It also describes nonfunctional requirements, 
-design constraints and other factors necessary to provide a complete and comprehensive description of the requirements for the software.]
+This Software Requirements Specification was created to collect and organize the requirements for the LazyPlant application. It contains a thorough description of the expected functionality for the project and non-functional requirements. These are critical to the understanding between the hardware and software. The document will also form the basis for cost estimation and subsequent validation of the results obtained.
 
 ### 1.2 Scope
 [A brief description of the software application that the SRS applies to; the feature or other subsystem grouping; what Use-Case model(s) it is associated with;  and anything 
 else that is affected or influenced by this document.]
 
 ### 1.3 Definitions, Acronyms and Abbreviations
-[This subsection should provide the definitions of all terms, acronyms, and abbreviations required to properly interpret the SRS.  This information may be provided by reference 
-to the project Glossary.]
-
 | Abbrevation | Explanation                            |
 | ----------- | -------------------------------------- |
 | SRS         | Software Requirements Specification    |
 | n/a         | not applicable                         |
 | tbd         | to be determined                       |
+| UCD         | Use Case Diagram                       |
 | ----------- | -------------------------------------- |
 
 ### 1.4 References
-[This subsection should provide a complete list of all documents referenced elsewhere in the SRS.  Each document should be identified by title, report number (if applicable), 
-date, and publishing organization.  Specify the sources from which the references can be obtained. This information may be provided by reference to an appendix or to another 
-document.]
+
 | Title                                                                           | Date       | Publishing organization   |
 | --------------------------------------------------------------------------------|:----------:| ------------------------- |
-| [Topic](URL)                                                                    | XX.XX.XXXX | <author>                  |
+| [Use Case Diagram LazyPlants](https://lazysmartplants.files.wordpress.com/2020/10/ucd.png?w=1024)| 15.10.2020 | LazyPlants |
 | --------------------------------------------------------------------------------|:----------:| ------------------------- |
 
 
@@ -99,7 +86,7 @@ Instead, it provides a background for those requirements, which are defined in d
 
 
 ### 2.1 Vision
-Our vision is to create an automatic plant watering system for all those that cant keep their plants alive because they’re too lazy to water them. With ‚LazyPlants‘ we want to save those sad, dried out plants. To give them back the joy of life, we want to develop a cost-effective solution. The plants should be optimally monitored and supplied by microcontrollers and sensors.
+Our vision is to create an automatic plant watering system for all those that cant keep their plants alive because they’re too lazy to water them. With "LazyPlants" we want to save those sad, dried out plants. To give them back the joy of life, we want to develop a cost-effective solution. The plants should be optimally monitored and supplied by microcontrollers and sensors.
 
 ### 2.2 Use Case Diagram
 ![Use Case Diagram](https://lazysmartplants.files.wordpress.com/2020/10/ucd.png?w=1024)
