@@ -1,11 +1,7 @@
 Project - LazyPlants | Software Requirements Specification
 ======
-Version <1.0>
-======
 
 - [Project - LazyPlants | Software Requirements Specification](#project---lazyplants--software-requirements-specification)
-- [Version <1.0>](#version-10)
-  - [#Revision History](#revision-history)
   - [1. Introduction](#1-introduction)
     - [1.1 Purpose](#11-purpose)
     - [1.2 Scope](#12-scope)
@@ -47,6 +43,7 @@ Version <1.0>
 |    Date    | Version | Description |
 |------------|---------|-------------|
 | 15.10.2020 |   1.0   |  topic 1-2  |
+| 28.10.2020 |   1.1   |new UCs in 3.1|
 
 ## 1. Introduction
 ### 1.1 Purpose
@@ -62,6 +59,8 @@ Our goal for this semester is to connect all hardware so that data can be exchan
 | n/a         | not applicable                         |
 | tbd         | to be determined                       |
 | UCD         | Use Case Diagram                       |
+| UC          | Use Case                               |
+| Flutter     | Flutter is Google’s UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase. |
 | ----------- | -------------------------------------- |
 
 ### 1.4 References
@@ -91,13 +90,6 @@ to be determined (tbd)
 This section will list all functional requirements for "LazyPlants" and explains their functionality. Each of the following subsections represents a subsystem of our app.
 
 ### 3.1 Functionality
-[This section describes the functional requirements of the system for those requirements which are expressed in the natural language style. For many applications, this may 
-constitute the bulk of the SRS Package and thought should be given to the organization of this section. This section is typically organized by feature, but alternative 
-organization methods may also be appropriate, for example, organization by user or organization by subsystem.  Functional requirements may include feature sets, capabilities, 
-and security.
-Where application development tools, such as requirements tools, modeling tools, etc., are employed to capture the functionality, this section document will refer to the 
-availability of that data, indicating the location and name of the tool that is used to capture the data.]
-
 #### 3.1.1 Add Plant
 Every user can add their plants that they want to either get watered automatically or get a reminder to water them. First step is to register the ESP, after that the user needs to type in a name for it’s new plant. When adding the ESP and name happend, they can also insert a picture of the added plant. [UC: Add Plant](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/uc-add-plant.md)
 
