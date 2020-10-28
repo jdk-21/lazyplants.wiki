@@ -3,41 +3,43 @@ Project - LazyPlants | Software Requirements Specification
 Version <1.0>
 ======
 
-- [#Revision History](#-revision-history)
-- [1. Introduction](#1-introduction)
-  * [1.1 Purpose](#11-purpose)
-  * [1.2 Scope](#12-scope)
-  * [1.3 Definitions, Acronyms and Abbreviations](#13-definitions--acronyms-and-abbreviations)
-  * [1.4 References](#14-references)
-  * [1.5 Overview](#15-overview)
-- [2. Overall Description](#2-overall-description)
-  * [2.1 Vision](#21-vision)
-  * [2.2 Use Case Diagram](#22-use-case-diagram)
-  * [2.3 Technology Stack](#23-technology-stack)
-- [3. Specific Requirements](#3-specific-requirements)
-  * [3.1 Functionality](#31-functionality)
-    + [3.1.1 Functional Requirement One](#311-functional-requirement-one)
-- [3.2 Usability](#32-usability)
-  * [3.2.1 Usability Requirement One](#321-usability-requirement-one)
-- [3.3 Reliability](#33-reliability)
-  * [3.3.1 Reliability Requirement One](#331-reliability-requirement-one)
-- [3.4 Perfomance](#34-perfomance)
-  * [3.4.1 Performance Requirement One](#341-performance-requirement-one)
-  * [3.5 Supportability](#35-supportability)
-    + [3.5.1 Supportability Requirement One](#351-supportability-requirement-one)
-  * [3.6 Design Constraints](#36-design-constraints)
-    + [3.6.1 Design Constraint One](#361--design-constraint-one-)
-  * [3.7 On-line User Documentation and Help System Requirements](#37-on-line-user-documentation-and-help-system-requirements)
-  * [3.8 Purchased Components](#38-purchased-components)
-  * [3.9 Interfaces](#39-interfaces)
-    + [3.9.1 User Interfaces](#391-user-interfaces)
-    + [3.9.2 Hardware Interfaces](#392-hardware-interfaces)
-    + [3.9.3 Software Interfaces](#393-software-interfaces)
-    + [3.9.4 Communications Interfaces](#394-communications-interfaces)
-  * [3.10 Licensing Requirements](#310-licensing-requirements)
-  * [3.11 Legal, Copyright, and Other Notices](#311-legal--copyright--and-other-notices)
-  * [3.12 Applicable Standards](#312-applicable-standards)
-- [4. Supporting Information](#4-supporting-information)
+- [Project - LazyPlants | Software Requirements Specification](#project---lazyplants--software-requirements-specification)
+- [Version <1.0>](#version-10)
+  - [#Revision History](#revision-history)
+  - [1. Introduction](#1-introduction)
+    - [1.1 Purpose](#11-purpose)
+    - [1.2 Scope](#12-scope)
+    - [1.3 Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
+    - [1.4 References](#14-references)
+    - [1.5 Overview](#15-overview)
+  - [2. Overall Description](#2-overall-description)
+    - [2.1 Vision](#21-vision)
+    - [2.2 Use Case Diagram](#22-use-case-diagram)
+    - [2.3 Technology Stack](#23-technology-stack)
+  - [3. Specific Requirements](#3-specific-requirements)
+    - [3.1 Functionality](#31-functionality)
+      - [3.1.1 Add Plant](#311-add-plant)
+  - [3.2 Usability](#32-usability)
+    - [3.2.1 Usability Requirement One](#321-usability-requirement-one)
+  - [3.3 Reliability](#33-reliability)
+    - [3.3.1 Reliability Requirement One](#331-reliability-requirement-one)
+  - [3.4 Perfomance](#34-perfomance)
+    - [3.4.1 Performance Requirement One](#341-performance-requirement-one)
+    - [3.5 Supportability](#35-supportability)
+      - [3.5.1 Supportability Requirement One](#351-supportability-requirement-one)
+    - [3.6 Design Constraints](#36-design-constraints)
+      - [3.6.1 <Design Constraint One>](#361-design-constraint-one)
+    - [3.7 On-line User Documentation and Help System Requirements](#37-on-line-user-documentation-and-help-system-requirements)
+    - [3.8 Purchased Components](#38-purchased-components)
+    - [3.9 Interfaces](#39-interfaces)
+      - [3.9.1 User Interfaces](#391-user-interfaces)
+      - [3.9.2 Hardware Interfaces](#392-hardware-interfaces)
+      - [3.9.3 Software Interfaces](#393-software-interfaces)
+      - [3.9.4 Communications Interfaces](#394-communications-interfaces)
+    - [3.10 Licensing Requirements](#310-licensing-requirements)
+    - [3.11 Legal, Copyright, and Other Notices](#311-legal-copyright-and-other-notices)
+    - [3.12 Applicable Standards](#312-applicable-standards)
+  - [4. Supporting Information](#4-supporting-information)
 
 #Revision History
 -----
@@ -67,6 +69,8 @@ Our goal for this semester is to connect all hardware so that data can be exchan
 | Title                                                                           | Date       | Publishing organization   |
 | --------------------------------------------------------------------------------|:----------:| ------------------------- |
 | [Use Case Diagram LazyPlants](https://lazysmartplants.files.wordpress.com/2020/10/untitled-diagram-2.png?w=1024)| 15.10.2020 | LazyPlants |
+| [Activity Diagram Add Plant](https://lazysmartplants.files.wordpress.com/2020/10/use-case-1-2.png)| 28.10.2020 | LazyPlants |
+| [Activity Diagram Water Plants](https://lazysmartplants.files.wordpress.com/2020/10/use-case-12.png)| 28.10.2020 | LazyPlants |
 | --------------------------------------------------------------------------------|:----------:| ------------------------- |
 
 
@@ -94,8 +98,8 @@ and security.
 Where application development tools, such as requirements tools, modeling tools, etc., are employed to capture the functionality, this section document will refer to the 
 availability of that data, indicating the location and name of the tool that is used to capture the data.]
 
-#### 3.1.1 Functional Requirement One
-[The requirement description.]
+#### 3.1.1 Add Plant
+Every user can add their plants that they want to either get watered automatically or get a reminder to water them. First step is to register the ESP, after that the user needs to type in a name for it’s new plant. When adding the ESP and name happend, they can also insert a picture of the added plant. [UC: Add Plant]()
 
 ## 3.2 Usability
 [This section should include all of those requirements that affect usability. For example,
