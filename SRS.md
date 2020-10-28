@@ -99,11 +99,11 @@ Where application development tools, such as requirements tools, modeling tools,
 availability of that data, indicating the location and name of the tool that is used to capture the data.]
 
 #### 3.1.1 Add Plant
-Every user can add their plants that they want to either get watered automatically or get a reminder to water them. First step is to register the ESP, after that the user needs to type in a name for it’s new plant. When adding the ESP and name happend, they can also insert a picture of the added plant. [UC: Add Plant](/docs/UC/uc-add-plant.md)
+Every user can add their plants that they want to either get watered automatically or get a reminder to water them. First step is to register the ESP, after that the user needs to type in a name for it’s new plant. When adding the ESP and name happend, they can also insert a picture of the added plant. [UC: Add Plant](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/uc-add-plant.md)
 
 #### 3.1.2 Water Plants
 The user can start the watering mechanism manually. When the moisture of the plant is low, the app shows you that the plant needs water and that you can water them. When there is enough moisture, you can't water your plant. This pervents that the user overwaters their plants.
-[UC: Water Plants](/docs/UC/uc-water-plants.md)
+[UC: Water Plants](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/uc-add-plant.md)
 
 ## 3.2 Usability
 [This section should include all of those requirements that affect usability. For example,
