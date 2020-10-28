@@ -66,7 +66,7 @@ Our goal for this semester is to connect all hardware so that data can be exchan
 
 | Title                                                                           | Date       | Publishing organization   |
 | --------------------------------------------------------------------------------|:----------:| ------------------------- |
-| [Use Case Diagram LazyPlants](https://lazysmartplants.files.wordpress.com/2020/10/ucd.png?w=1024)| 15.10.2020 | LazyPlants |
+| [Use Case Diagram LazyPlants](https://lazysmartplants.files.wordpress.com/2020/10/untitled-diagram-2.png?w=1024)| 15.10.2020 | LazyPlants |
 | --------------------------------------------------------------------------------|:----------:| ------------------------- |
 
 
