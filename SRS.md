@@ -78,7 +78,7 @@ This section gives a quick overiew overview of the SRS: In the next chapter, the
 Our vision is to create an automatic plant watering system for all those that cant keep their plants alive because they’re too lazy to water them. With "LazyPlants" we want to save those sad, dried out plants. To give them back the joy of life, we want to develop a cost-effective solution. The plants should be optimally monitored and supplied by microcontrollers and sensors.
 
 ### 2.2 Use Case Diagram
-![Use Case Diagram](https://lazysmartplants.files.wordpress.com/2020/10/ucd.png?w=1024)
+![Use Case Diagram](https://lazysmartplants.files.wordpress.com/2020/10/untitled-diagram-2.png?w=1024)
 
 ### 2.3 Technology Stack
 to be determined (tbd)
