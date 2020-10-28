@@ -103,7 +103,7 @@ Every user can add their plants that they want to either get watered automatical
 
 #### 3.1.2 Water Plants
 The user can start the watering mechanism manually. When the moisture of the plant is low, the app shows you that the plant needs water and that you can water them. When there is enough moisture, you can't water your plant. This pervents that the user overwaters their plants.
-[UC: Water Plants](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/uc-add-plant.md)
+[UC: Water Plants](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/uc-water-plants.md)
 
 ## 3.2 Usability
 [This section should include all of those requirements that affect usability. For example,
