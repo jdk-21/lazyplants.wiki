@@ -185,3 +185,5 @@ include legal, quality and regulatory standards, industry standards for usabilit
 ![](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/classdiagramm.png)
 
  - Database Diagramm
+
+![](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/databasediagramm.PNG)
