@@ -180,5 +180,8 @@ components being developed for subsystems outside of the scope of this SRS but w
 include legal, quality and regulatory standards, industry standards for usability, interoperability, internationalization, operating system compliance, etc.]
 
 ## 4. Supporting Information
- - Class Diagram
+ - Class Diagramm
+
 ![](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/classdiagramm.png)
+
+ - Database Diagramm
