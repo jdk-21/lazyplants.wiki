@@ -180,10 +180,5 @@ components being developed for subsystems outside of the scope of this SRS but w
 include legal, quality and regulatory standards, industry standards for usability, interoperability, internationalization, operating system compliance, etc.]
 
 ## 4. Supporting Information
-[The supporting information makes the SRS easier to use.  It includes:
- - Table of contents
- - Index
- - Appendices
-
-These may include use-case storyboards or user-interface prototypes. When appendices are included, the SRS should explicitly state whether or not the appendices are to be 
-considered part of the requirements.]
+ - Class Diagram
+![](https://github.com/jdk-21/lazyplants/blob/master/docs/UC/classdiagramm.png)
