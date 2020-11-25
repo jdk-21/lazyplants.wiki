@@ -184,5 +184,6 @@ include legal, quality and regulatory standards, industry standards for usabilit
  - Table of contents
  - Index
  - Appendices
+
 These may include use-case storyboards or user-interface prototypes. When appendices are included, the SRS should explicitly state whether or not the appendices are to be 
 considered part of the requirements.]
